@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user1",
+      "description": "User avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njc2MzU5OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user2",
+      "description": "User avatar 2",
+      "imageUrl": "https://images.unsplash.com/photo-1544717304-a2db4a7b16ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMGZhY2V8ZW58MHx8fHwxNzY3NjMwNTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman face"
+    },
+    {
+      "id": "user3",
+      "description": "User avatar 3",
+      "imageUrl": "https://images.unsplash.com/photo-1531891437562-4301cf35b7e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYW4lMjBwcm9maWxlfGVufDB8fHx8MTc2NzYxNjUxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man profile"
+    },
+    {
+      "id": "sneaker1-1",
+      "description": "Urban Runner front",
+      "imageUrl": "https://images.unsplash.com/photo-1615290642708-a37192ba54ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxibHVlJTIwc25lYWtlcnxlbnwwfHx8fDE3Njc3MTE1ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue sneaker"
+    },
+    {
+      "id": "sneaker1-2",
+      "description": "Urban Runner side",
+      "imageUrl": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxydW5uaW5nJTIwc2hvZXxlbnwwfHx8fDE3Njc2OTQ2ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoe"
+    },
+    {
+      "id": "sneaker1-3",
+      "description": "Urban Runner back",
+      "imageUrl": "https://images.unsplash.com/photo-1724921194808-b5b700dc99ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzaG9lJTIwc29sZXxlbnwwfHx8fDE3Njc2MjQ5Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoe sole"
+    },
+    {
+      "id": "sneaker2-1",
+      "description": "Retro High Top front",
+      "imageUrl": "https://images.unsplash.com/photo-1580902394767-81b0facc0894?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZWQlMjBzbmVha2VyfGVufDB8fHx8MTc2NzcxMTU4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red sneaker"
+    },
+    {
+      "id": "sneaker2-2",
+      "description": "Retro High Top side",
+      "imageUrl": "https://images.unsplash.com/photo-1635770997779-8ec3396088a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYXNrZXRiYWxsJTIwc2hvZXxlbnwwfHx8fDE3Njc3MTE1ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball shoe"
+    },
+    {
+      "id": "sneaker3-1",
+      "description": "Green Street King front",
+      "imageUrl": "https://images.unsplash.com/photo-1555378322-2d4b84bc2790?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxncmVlbiUyMHNob2V8ZW58MHx8fHwxNzY3NzExNTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green shoe"
+    },
+    {
+      "id": "sneaker4-1",
+      "description": "Classic White front",
+      "imageUrl": "https://images.unsplash.com/photo-1580902215245-bd46881c72c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3aGl0ZSUyMHNuZWFrZXJ8ZW58MHx8fHwxNzY3NjA4MjI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white sneaker"
+    },
+    {
+      "id": "sneaker5-1",
+      "description": "Blackout Runner front",
+      "imageUrl": "https://images.unsplash.com/photo-1580902394883-98f8d5af85fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmxhY2slMjBzaG9lfGVufDB8fHx8MTc2NzcxMTU4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black shoe"
+    },
+    {
+      "id": "sneaker6-1",
+      "description": "Future Tech front",
+      "imageUrl": "https://images.unsplash.com/photo-1627847307193-9967c15b123c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmdXR1cmlzdGljJTIwc25lYWtlcnxlbnwwfHx8fDE3Njc3MTE1ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic sneaker"
+    }
+  ]
 }
